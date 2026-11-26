@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Brand navy — from Figma spec */
+  --color-brand: #1934A0;
+  --color-ink-900: #1934A0;
+  --color-paper: #FFFFFF;
+  --color-paper-dim: #F5F5F5;
+  --color-ink: #0D0D0D;
+  --color-hairline: #D9D9D9;
+
+  /* Industry color system (RAECO) — every stakeholder maps to exactly one of
+     these 5 industries, and every line/tint on the map, stakeholder grid, and
+     landing-page blocks derives its color from this table, not per-role. */
+  --color-industry-real-estate: #EB8588;
+  --color-industry-architecture: #E9A7FA;
+  --color-industry-engineering: #ACE0FD;
+  --color-industry-construction: #99E4B3;
+  --color-industry-operation: #A1ACD1;
+
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+/* Treemap task blocks — hover/focus affordance */
+.tm-task:not(:disabled):hover,
+.tm-task:not(:disabled):focus-visible {
+  border-color: var(--color-brand) !important;
+  box-shadow: 0 10px 26px rgba(25, 52, 160, 0.16) !important;
+  z-index: 5;
+}
